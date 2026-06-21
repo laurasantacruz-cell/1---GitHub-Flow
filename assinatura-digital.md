@@ -1,0 +1,3 @@
+# Assinatura Digital
+
+A funcionalidade de assinatura digital permite autenticar e validar documentos médicos eletronicamente, garantindo a integridade, a autenticidade e a rastreabilidade das informações registradas no sistema. Por meio dessa funcionalidade, profissionais autorizados podem assinar documentos de forma segura, reduzindo a necessidade de processos manuais e contribuindo para maior confiabilidade e conformidade no gerenciamento de documentos médicos.
